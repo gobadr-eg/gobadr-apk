@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Go Badr — تحميل التطبيق</title>
+<meta name="description" content="Go Badr — تطبيق توصيل الأكل. حمّل التطبيق واطلب من مطاعمك المفضلة.">
+<meta property="og:title" content="Go Badr — تحميل التطبيق">
+<meta property="og:description" content="حمّل تطبيق Go Badr واطلب من مطاعمك المفضلة.">
+<style>
+  :root {
+    --bg: #0A0A0C;
+    --surface: #14141A;
+    --line: rgba(255,255,255,.10);
+    --gold: #D4AF37;
+    --gold-soft: rgba(212,175,55,.14);
+    --ink: #F4F1EA;
+    --muted: #9A9AA6;
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; }
+  body {
+    background: radial-gradient(1200px 600px at 50% -10%, #1a1a22 0%, var(--bg) 55%) no-repeat, var(--bg);
+    color: var(--ink);
+    font-family: "Segoe UI", "Cairo", "Noto Naskh Arabic", Tahoma, Arial, sans-serif;
+    line-height: 1.8;
+    -webkit-font-smoothing: antialiased;
+  }
+  .wrap { max-width: 720px; margin: 0 auto; padding: 28px 20px 56px; }
+  .brand { display: flex; align-items: center; gap: 12px; justify-content: center; margin-top: 12px; }
+  .logo {
+    width: 64px; height: 64px; border-radius: 18px;
+    background: linear-gradient(145deg, #1d1d26, #0d0d12);
+    border: 1px solid var(--line);
+    display: grid; place-items: center;
+    font-size: 26px; font-weight: 800; color: var(--gold);
+    box-shadow: 0 8px 30px rgba(0,0,0,.5);
+  }
+  h1 { font-size: 26px; margin: 0; letter-spacing: .3px; }
+  .sub { color: var(--muted); font-size: 14px; margin: 2px 0 0; }
+  .hero { text-align: center; margin-top: 10px; }
+  .note {
+    margin: 22px 0 6px;
+    background: var(--gold-soft);
+    border: 1px solid rgba(212,175,55,.35);
+    color: #F0DFA8;
+    border-radius: 14px;
+    padding: 12px 14px;
+    font-size: 14px;
+    text-align: center;
+  }
+  .note b { color: var(--gold); }
+  .card {
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: 18px;
+    padding: 18px;
+    margin-top: 18px;
+  }
+  .cta {
+    display: block;
+    text-align: center;
+    background: linear-gradient(180deg, #E3C158, #C9A32E);
+    color: #17130a;
+    font-weight: 800;
+    font-size: 18px;
+    text-decoration: none;
+    border-radius: 16px;
+    padding: 16px 18px;
+    box-shadow: 0 10px 26px rgba(212,175,55,.22);
+  }
+  .cta:active { transform: translateY(1px); }
+  .meta {
+    display: flex; justify-content: space-between; gap: 10px;
+    color: var(--muted); font-size: 12.5px; margin-top: 12px; flex-wrap: wrap;
+  }
+  .meta code { color: #C9C9D2; font-size: 11.5px; word-break: break-all; }
+  h2 { font-size: 17px; margin: 26px 0 10px; color: var(--gold); }
+  ul { margin: 0; padding-inline-start: 20px; color: #D8D6D0; font-size: 14.5px; }
+  li { margin: 6px 0; }
+  .shots { display: flex; gap: 12px; overflow-x: auto; padding: 4px 2px 12px; scroll-snap-type: x mandatory; }
+  .shots img {
+    height: 380px; width: auto; border-radius: 16px;
+    border: 1px solid var(--line); background: #000;
+    scroll-snap-align: center;
+    box-shadow: 0 10px 26px rgba(0,0,0,.45);
+  }
+  .steps { counter-reset: s; list-style: none; padding: 0; }
+  .steps li {
+    counter-increment: s;
+    position: relative;
+    padding-inline-start: 38px;
+    margin: 10px 0;
+    font-size: 14.5px;
+    color: #D8D6D0;
+  }
+  .steps li::before {
+    content: counter(s);
+    position: absolute; inset-inline-start: 0; top: 2px;
+    width: 26px; height: 26px; border-radius: 50%;
+    background: var(--gold-soft); color: var(--gold);
+    border: 1px solid rgba(212,175,55,.35);
+    display: grid; place-items: center;
+    font-size: 13px; font-weight: 700;
+  }
+  footer { margin-top: 30px; text-align: center; color: var(--muted); font-size: 12.5px; }
+  footer a { color: var(--gold); text-decoration: none; }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <div class="brand">
+    <div class="logo">GB</div>
+    <div>
+      <h1>Go Badr</h1>
+      <p class="sub">جو بدر — توصيل الأكل</p>
+    </div>
+  </div>
+
+  <div class="note">
+    الخدمة تحت الصيانة حاليًا وترجع <b>1 يناير</b>. التطبيق بيتثبت عادي، والطلب هيشتغل أول ما الخدمة ترجع.
+  </div>
+
+  <div class="card">
+    <a class="cta" href="https://github.com/gobadr-eg/gobadr-apk/releases/download/v1.0.0-102037/GoBadr.apk" rel="noopener">
+      حمّل التطبيق (APK)
+    </a>
+    <div class="meta">
+      <span>الإصدار 1.0.0 · build 102037</span>
+      <span>الحجم 19.6 ميجابايت</span>
+    </div>
+    <div class="meta">
+      <span>SHA-256</span>
+      <code>51aef4acc03f2ebd22f3722d57d7edf483bc870036eb500752b590e75e3ad0c3</code>
+    </div>
+  </div>
+
+  <h2>صور من التطبيق</h2>
+  <div class="shots">
+    <img src="img/splash.png" alt="شاشة البداية" loading="lazy">
+    <img src="img/restaurants.png" alt="المطاعم" loading="lazy">
+    <img src="img/menu.png" alt="منيو المطعم" loading="lazy">
+  </div>
+
+  <h2>إيه اللي في التطبيق</h2>
+  <ul>
+    <li>مطاعم وسوبر ماركت وصيدلية في مكان واحد.</li>
+    <li>تتبع الطلب خطوة بخطوة من المطعم لحد باب البيت.</li>
+    <li>الدفع كاش عند الاستلام.</li>
+    <li>تقييم الطلب والمطعم بعد التسليم.</li>
+  </ul>
+
+  <h2>طريقة التثبيت</h2>
+  <ol class="steps">
+    <li>دوس «حمّل التطبيق» ووافق على تنزيل الملف.</li>
+    <li>لو الجهاز سأل، اسمح بـ«تثبيت تطبيقات من مصادر غير معروفة» للمتصفح.</li>
+    <li>افتح الملف واضغط تثبيت.</li>
+    <li>لو عندك نسخة قديمة، التحديث بيتثبت فوقها من غير ما تمسح أي حاجة.</li>
+  </ol>
+
+  <footer>
+    GoBadr · الدعم <a href="tel:01063750317">01063750317</a>
+  </footer>
+</div>
+</body>
+</html>
